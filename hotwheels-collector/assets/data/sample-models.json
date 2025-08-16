@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "castingId": "C001",
+    "name": "Twin Mill",
+    "year": 1969,
+    "series": "Original 16",
+    "number": "",
+    "color": "Spectraflame Red",
+    "imageUrl": "https://picsum.photos/seed/twinmill/600/400"
+  },
+  {
+    "id": 2,
+    "castingId": "C002",
+    "name": "Bone Shaker",
+    "year": 2006,
+    "series": "First Editions",
+    "number": "",
+    "color": "Matte Black",
+    "imageUrl": "https://picsum.photos/seed/boneshaker/600/400"
+  },
+  {
+    "id": 3,
+    "castingId": "C003",
+    "name": "Volkswagen Drag Bus",
+    "year": 1996,
+    "series": "Treasure Hunt",
+    "number": "",
+    "color": "Blue",
+    "imageUrl": "https://picsum.photos/seed/vwdragbus/600/400"
+  },
+  {
+    "id": 4,
+    "castingId": "C004",
+    "name": "Nissan Skyline GT-R (R34)",
+    "year": 2002,
+    "series": "Mainline",
+    "number": "",
+    "color": "Blue",
+    "imageUrl": "https://picsum.photos/seed/skyline/600/400"
+  },
+  {
+    "id": 5,
+    "castingId": "C005",
+    "name": "Ferrari F40",
+    "year": 1988,
+    "series": "Mainline",
+    "number": "",
+    "color": "Red",
+    "imageUrl": "https://picsum.photos/seed/f40/600/400"
+  },
+  {
+    "id": 6,
+    "castingId": "C006",
+    "name": "Dodge Viper RT/10",
+    "year": 1992,
+    "series": "Mainline",
+    "number": "",
+    "color": "Red",
+    "imageUrl": "https://picsum.photos/seed/viper/600/400"
+  },
+  {
+    "id": 7,
+    "castingId": "C007",
+    "name": "Honda S2000",
+    "year": 2003,
+    "series": "First Editions",
+    "number": "",
+    "color": "Yellow",
+    "imageUrl": "https://picsum.photos/seed/s2000/600/400"
+  },
+  {
+    "id": 8,
+    "castingId": "C008",
+    "name": "Toyota Supra",
+    "year": 1994,
+    "series": "Mainline",
+    "number": "",
+    "color": "Orange",
+    "imageUrl": "https://picsum.photos/seed/supra/600/400"
+  },
+  {
+    "id": 9,
+    "castingId": "C009",
+    "name": "Porsche 911 GT3 RS",
+    "year": 2010,
+    "series": "Mainline",
+    "number": "",
+    "color": "Green",
+    "imageUrl": "https://picsum.photos/seed/gt3rs/600/400"
+  },
+  {
+    "id": 10,
+    "castingId": "C010",
+    "name": "Lamborghini Countach",
+    "year": 1988,
+    "series": "Mainline",
+    "number": "",
+    "color": "White",
+    "imageUrl": "https://picsum.photos/seed/countach/600/400"
+  },
+  {
+    "id": 11,
+    "castingId": "C011",
+    "name": "Chevrolet Camaro Z28",
+    "year": 1995,
+    "series": "Mainline",
+    "number": "",
+    "color": "Blue",
+    "imageUrl": "https://picsum.photos/seed/camaro/600/400"
+  },
+  {
+    "id": 12,
+    "castingId": "C012",
+    "name": "Ford Mustang GT",
+    "year": 1999,
+    "series": "Mainline",
+    "number": "",
+    "color": "Red",
+    "imageUrl": "https://picsum.photos/seed/mustang/600/400"
+  },
+  {
+    "id": 13,
+    "castingId": "C013",
+    "name": "Mazda RX-7",
+    "year": 1995,
+    "series": "Mainline",
+    "number": "",
+    "color": "Yellow",
+    "imageUrl": "https://picsum.photos/seed/rx7/600/400"
+  },
+  {
+    "id": 14,
+    "castingId": "C014",
+    "name": "Subaru Impreza WRX STI",
+    "year": 2007,
+    "series": "Mainline",
+    "number": "",
+    "color": "Blue",
+    "imageUrl": "https://picsum.photos/seed/wrx/600/400"
+  },
+  {
+    "id": 15,
+    "castingId": "C015",
+    "name": "Tesla Roadster",
+    "year": 2008,
+    "series": "Mainline",
+    "number": "",
+    "color": "Orange",
+    "imageUrl": "https://picsum.photos/seed/roadster/600/400"
+  },
+  {
+    "id": 16,
+    "castingId": "C016",
+    "name": "Volkswagen Beetle",
+    "year": 1968,
+    "series": "Mainline",
+    "number": "",
+    "color": "Light Blue",
+    "imageUrl": "https://picsum.photos/seed/beetle/600/400"
+  },
+  {
+    "id": 17,
+    "castingId": "C017",
+    "name": "Chevrolet Corvette C8",
+    "year": 2020,
+    "series": "Mainline",
+    "number": "",
+    "color": "Red",
+    "imageUrl": "https://picsum.photos/seed/c8/600/400"
+  },
+  {
+    "id": 18,
+    "castingId": "C018",
+    "name": "Jeep Wrangler",
+    "year": 1997,
+    "series": "Mainline",
+    "number": "",
+    "color": "Green",
+    "imageUrl": "https://picsum.photos/seed/wrangler/600/400"
+  },
+  {
+    "id": 19,
+    "castingId": "C019",
+    "name": "Ford F-150 Raptor",
+    "year": 2012,
+    "series": "Mainline",
+    "number": "",
+    "color": "Blue",
+    "imageUrl": "https://picsum.photos/seed/raptor/600/400"
+  },
+  {
+    "id": 20,
+    "castingId": "C020",
+    "name": "McLaren F1",
+    "year": 1994,
+    "series": "Mainline",
+    "number": "",
+    "color": "Silver",
+    "imageUrl": "https://picsum.photos/seed/mclarenf1/600/400"
+  }
+]
